@@ -1,0 +1,11 @@
+{
+  "format": "sov-business-json",
+  "version": 2,
+  "algorithm": "aes-256-gcm",
+  "keyId": "38982efea8eeccc7",
+  "kdf": "scrypt-v1",
+  "kdfSalt": "/YBZbeNgqaOUHh2ybI5pqw==",
+  "iv": "oaAIdQVkGhaDb5km",
+  "tag": "w/6hKcnwwdMpYmLGPhvFWw==",
+  "ciphertext": "+rK0cumNTTHcqHjk+IYahCpixFqwjwENybsvRiy1106Jlw7wMY+6O4BZjCKlnRWfcZvSyu6lEgAQ8DZguFpqjpLt8v8twi7HZSGq9EEAPRbH44hOfdyDER4+T5v4JGXRS6RwdEgCUS/jaJbWbB9zxtk14WRWgODVy2rBXG1WttMm9uJGUKiBKQpm2brI7vGbbkoytbnlKSpM66+I17rQc88RVI/J/pVW96uxool9rhbyucXiwHhmno+uFMLPJBIjBBMxn0n1QdHiim2NCI0KeuaegNkKFfT/PUaSWTdtad/gc3kC0VpPH6YWY2zbZmQWzjGOJbiLidhiTodL2+ekjMlc93IXpHPMXO+xng3heZu5CK+aekTvUO6ye2VaNIbpF/++FDhVOW0RND99u4C631fCDv3vLl0/EOr759iSOH3iZRIRnEAnK7d0/MRi3sIKfUOebVupeFCc8xNNqKK2XNcr8O9sjnmQEdxFbTKxPWPM2Cu8jYod+BgjNp0RNOnuIg0PZoMPP9xj8/AltLCBbayCLN/VJfFwvGetNS89QSgkVqAOGmmWnoQ+DJupTkcE41ZBk8H1eKas7VBtjIc+TShwn8ABlYsWsJaswdfhWorYN1+XOSXznayxHA5k3UgDvKCP6RCe7rjC4/S7r+f65s7JjKaSe0alAcPbzqk1zHSvcfBL5bZ47HuT16bIt+i8nllRncjE4T3hXh9V62gP8HfmO9VEMBvoVGjj95GYIl+9rlQUXXPgxZH97smm/BWQ0gcHb0aQxcJ8q3dFGurJdrN9xj7nFQFOriWD8i86pEMIMiWNHr4fuyjByFd5zZXlhiGNbx9/7JiuQ5frQiONfKdwBOuhwSTcArbrQSPu"
+}
